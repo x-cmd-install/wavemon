@@ -46,7 +46,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,273 · **Forks**: 80 · **Open issues**: 112 · **Contributors**: 20
+- **Stars**: 1,274 · **Forks**: 80 · **Open issues**: 112 · **Contributors**: 20
 
 ## Totals (cumulative)
 
@@ -56,12 +56,31 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-09-29 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-08-30 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-01 | 0 | 0 | 0 | 1 | 0 | 0 |
-| 360d | 2025-12-03 | 1 | 0 | 0 | 3 | 2 | 0 |
-| last720d | 2024-12-08 | 1 | 3 | 0 | 7 | 2 | 19 |
+| 30d | 2026-10-30 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-09-30 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-08-31 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-02 | 0 | 0 | 0 | 1 | 0 | 0 |
+| 360d | 2025-12-04 | 1 | 0 | 0 | 3 | 2 | 0 |
+| last720d | 2024-12-09 | 1 | 3 | 0 | 7 | 2 | 19 |
+
+## Distribution status
+
+Reported by **98** distros on [repology.org](https://repology.org/project/wavemon). **33** are ✅ on the latest upstream release, **60** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `0.9.7` | ✅ latest |
+| Debian 14 | `0.9.7` | ✅ latest |
+| Debian 13 | `0.9.1` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `0.9.1` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `0.9.1` | ⚠️ outdated |
+| Arch | `0.9.7` | ✅ latest |
+| Homebrew | `0.9.7` | ✅ latest |
+| Fedora rawhide | `0.9.7` | ✅ latest |
+| Nix unstable | `0.9.7` | ✅ latest |
+| Void | `0.9.7` | ✅ latest |
+| Alpine edge | `0.9.7` | ✅ latest |
+| openSUSE Tumbleweed | `0.9.7` | ✅ latest |
 
 ## Improve this data
 
@@ -72,4 +91,4 @@ Install metadata for wavemon lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T08:24:17Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T08:23:46Z._
