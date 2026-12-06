@@ -1,112 +1,29 @@
-- repo: pardus_21
-  subrepo: main
+- repo: ubuntu_18_04
+  subrepo: bionic/universe
   srcname: wavemon
   binnames:
     - wavemon
   visiblename: wavemon
-  version: 0.9.1
-  origversion: 0.9.1-1
+  version: 0.8.1
+  origversion: 0.8.1-1
   status: outdated
   maintainers:
     - jmccrohan@gmail.com
   categories:
-    - net
-- repo: devuan_4_0
-  subrepo: chimaera/main
+    - universe/net
+- repo: ubuntu_14_04
+  subrepo: trusty/universe
   srcname: wavemon
   binnames:
     - wavemon
-  visiblename: wavemon
-  version: 0.9.1
-  origversion: 0.9.1-1
-  status: outdated
-  maintainers:
-    - jmccrohan@gmail.com
-  categories:
-    - net
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: wavemon
-  binnames:
-    - wavemon
-  visiblename: wavemon
-  version: 0.9.7
-  origversion: 0.9.7-0.1
-  status: newest
-  maintainers:
-    - jmccrohan@gmail.com
-  categories:
-    - net
-- repo: parrot
-  subrepo: parrot-updates/main
-  srcname: wavemon
-  binnames:
-    - wavemon
-  visiblename: wavemon
-  version: 0.9.1
-  origversion: 0.9.1-1
-  status: outdated
-  maintainers:
-    - jmccrohan@gmail.com
-  categories:
-    - net
-- repo: parrot
-  subrepo: parrot/main
-  srcname: wavemon
-  binnames:
-    - wavemon
-  visiblename: wavemon
-  version: 0.9.1
-  origversion: 0.9.1-1
-  status: outdated
-  maintainers:
-    - jmccrohan@gmail.com
-  categories:
-    - net
-- repo: pld
-  srcname: wavemon
   visiblename: wavemon
   version: 0.7.6
   origversion: 0.7.6-2
   status: outdated
-- repo: nix_stable_24_05
-  srcname: wavemon
-  visiblename: wavemon
-  version: 0.9.5
-  origversion: null
-  status: outdated
-  summary: Ncurses-based monitoring application for wireless network devices
   maintainers:
-    - 7c6f434c@mail.ru
-    - fpletz@fnordicwalking.de
-  licenses:
-    - GPL-3.0-or-later
-- repo: alpine_3_17
-  subrepo: community
-  srcname: wavemon
-  binname: wavemon-doc
-  visiblename: wavemon-doc
-  version: 0.9.4
-  origversion: 0.9.4-r2
-  status: outdated
-  summary: Ncurses-based monitoring application for wireless network devices (documentation)
-  maintainers:
-    - fabian@affolter-engineering.ch
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_17
-  subrepo: community
-  srcname: wavemon
-  binname: wavemon
-  visiblename: wavemon
-  version: 0.9.4
-  origversion: 0.9.4-r2
-  status: outdated
-  summary: Ncurses-based monitoring application for wireless network devices
-  maintainers:
-    - fabian@affolter-engineering.ch
-  licenses:
-    - GPL-2.0-or-later
+    - jmccrohan@gmail.com
+  categories:
+    - universe/net
 - repo: alpine_3_18
   subrepo: community
   srcname: wavemon
@@ -277,6 +194,32 @@
   licenses:
     - GPL-2.0-or-later
 - repo: alpine_3_24
+  subrepo: community
+  srcname: wavemon
+  binname: wavemon-doc
+  visiblename: wavemon-doc
+  version: 0.9.7
+  origversion: 0.9.7-r0
+  status: newest
+  summary: Ncurses-based monitoring application for wireless network devices (documentation)
+  maintainers:
+    - fallback-mnt-alpine@repology
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_25
+  subrepo: community
+  srcname: wavemon
+  binname: wavemon
+  visiblename: wavemon
+  version: 0.9.7
+  origversion: 0.9.7-r0
+  status: newest
+  summary: Ncurses-based monitoring application for wireless network devices
+  maintainers:
+    - fallback-mnt-alpine@repology
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_25
   subrepo: community
   srcname: wavemon
   binname: wavemon-doc
@@ -444,6 +387,32 @@
     - jmccrohan@gmail.com
   categories:
     - misc
+- repo: devuan_4_0
+  subrepo: chimaera/main
+  srcname: wavemon
+  binnames:
+    - wavemon
+  visiblename: wavemon
+  version: 0.9.1
+  origversion: 0.9.1-1
+  status: outdated
+  maintainers:
+    - jmccrohan@gmail.com
+  categories:
+    - net
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: wavemon
+  binnames:
+    - wavemon
+  visiblename: wavemon
+  version: 0.9.7
+  origversion: 0.9.7-0.1
+  status: newest
+  maintainers:
+    - jmccrohan@gmail.com
+  categories:
+    - net
 - repo: epel_7
   srcname: wavemon
   visiblename: wavemon
@@ -460,22 +429,6 @@
   visiblename: wavemon
   version: 0.9.2
   origversion: 0.9.2-1.el8
-  status: outdated
-  summary: Ncurses-based monitoring application for wireless network devices
-  licenses:
-    - GPLv2+
-  categories:
-    - Unspecified
-- repo: fedora_39
-  subrepo: release
-  srcname: wavemon
-  binnames:
-    - wavemon
-    - wavemon-debuginfo
-    - wavemon-debugsource
-  visiblename: wavemon
-  version: 0.9.4
-  origversion: 0.9.4-5.fc39
   status: outdated
   summary: Ncurses-based monitoring application for wireless network devices
   licenses:
@@ -540,6 +493,19 @@
     - GPL-3.0-or-later AND ISC
   categories:
     - Unspecified
+- repo: ubuntu_25_04
+  subrepo: plucky/universe
+  srcname: wavemon
+  binnames:
+    - wavemon
+  visiblename: wavemon
+  version: 0.9.1
+  origversion: 0.9.1-1
+  status: outdated
+  maintainers:
+    - jmccrohan@gmail.com
+  categories:
+    - universe/net
 - repo: fedora_44
   subrepo: updates
   srcname: wavemon
@@ -582,6 +548,19 @@
     - GPL-3.0-or-later AND ISC
   categories:
     - Unspecified
+- repo: ubuntu_16_04
+  subrepo: xenial/universe
+  srcname: wavemon
+  binnames:
+    - wavemon
+  visiblename: wavemon
+  version: 0.8.0
+  origversion: 0.8.0-1
+  status: outdated
+  maintainers:
+    - jmccrohan@gmail.com
+  categories:
+    - universe/net
 - repo: gentoo
   srcname: net-wireless/wavemon
   visiblename: net-wireless/wavemon
@@ -596,18 +575,6 @@
     - GPL-3
   categories:
     - net-wireless
-- repo: nix_stable_24_11
-  srcname: wavemon
-  visiblename: wavemon
-  version: 0.9.6
-  origversion: null
-  status: outdated
-  summary: Ncurses-based monitoring application for wireless network devices
-  maintainers:
-    - 7c6f434c@mail.ru
-    - fpletz@fnordicwalking.de
-  licenses:
-    - GPL-3.0-or-later
 - repo: gentoo
   srcname: net-wireless/wavemon
   visiblename: net-wireless/wavemon
@@ -781,6 +748,30 @@
   summary: Ncurses-based monitoring application for wireless network devices
   licenses:
     - GPL-3.0-or-later
+- repo: nix_stable_24_05
+  srcname: wavemon
+  visiblename: wavemon
+  version: 0.9.5
+  origversion: null
+  status: outdated
+  summary: Ncurses-based monitoring application for wireless network devices
+  maintainers:
+    - 7c6f434c@mail.ru
+    - fpletz@fnordicwalking.de
+  licenses:
+    - GPL-3.0-or-later
+- repo: nix_stable_24_11
+  srcname: wavemon
+  visiblename: wavemon
+  version: 0.9.6
+  origversion: null
+  status: outdated
+  summary: Ncurses-based monitoring application for wireless network devices
+  maintainers:
+    - 7c6f434c@mail.ru
+    - fpletz@fnordicwalking.de
+  licenses:
+    - GPL-3.0-or-later
 - repo: nix_stable_25_05
   srcname: wavemon
   visiblename: wavemon
@@ -806,6 +797,18 @@
   licenses:
     - GPL-3.0-or-later
 - repo: nix_stable_26_05
+  srcname: wavemon
+  visiblename: wavemon
+  version: 0.9.7
+  origversion: null
+  status: newest
+  summary: Ncurses-based monitoring application for wireless network devices
+  maintainers:
+    - 7c6f434c@mail.ru
+    - fpletz@fnordicwalking.de
+  licenses:
+    - GPL-3.0-or-later
+- repo: nix_stable_26_11
   srcname: wavemon
   visiblename: wavemon
   version: 0.9.7
@@ -868,7 +871,7 @@
     - wavemon
   visiblename: wavemon
   version: 0.9.7
-  origversion: 0.9.7-1
+  origversion: 0.9.7-2
   status: newest
   summary: Wireless network devices monitoring application
   maintainers:
@@ -956,17 +959,51 @@
     - jmccrohan@gmail.com
   categories:
     - net
-- repo: parabola
-  subrepo: extra
+- repo: pardus_21
+  subrepo: main
   srcname: wavemon
-  binname: wavemon
+  binnames:
+    - wavemon
   visiblename: wavemon
-  version: 0.9.7
-  origversion: 0.9.7-1
-  status: newest
-  summary: Ncurses-based monitoring application for wireless network devices
-  licenses:
-    - GPL-3.0-or-later
+  version: 0.9.1
+  origversion: 0.9.1-1
+  status: outdated
+  maintainers:
+    - jmccrohan@gmail.com
+  categories:
+    - net
+- repo: parrot
+  subrepo: parrot/main
+  srcname: wavemon
+  binnames:
+    - wavemon
+  visiblename: wavemon
+  version: 0.9.1
+  origversion: 0.9.1-1
+  status: outdated
+  maintainers:
+    - jmccrohan@gmail.com
+  categories:
+    - net
+- repo: parrot
+  subrepo: parrot-updates/main
+  srcname: wavemon
+  binnames:
+    - wavemon
+  visiblename: wavemon
+  version: 0.9.1
+  origversion: 0.9.1-1
+  status: outdated
+  maintainers:
+    - jmccrohan@gmail.com
+  categories:
+    - net
+- repo: pld
+  srcname: wavemon
+  visiblename: wavemon
+  version: 0.7.6
+  origversion: 0.7.6-2
+  status: outdated
 - repo: ptxdist
   srcname: wavemon
   visiblename: wavemon
@@ -1084,6 +1121,34 @@
     - ricardsonwilliams+slackbuild@gmail.com
   categories:
     - network
+- repo: slitaz_i486
+  srcname: wavemon
+  binname: wavemon
+  visiblename: wavemon
+  version: 0.9.1
+  origversion: null
+  status: outdated
+  summary: An ncurses-based monitoring application for wireless network devices.
+  maintainers:
+    - paul@slitaz.org
+  licenses:
+    - GPL3
+  categories:
+    - network
+- repo: slitaz_x86_64
+  srcname: wavemon
+  binname: wavemon
+  visiblename: wavemon
+  version: 0.9.1
+  origversion: null
+  status: outdated
+  summary: An ncurses-based monitoring application for wireless network devices.
+  maintainers:
+    - paul@slitaz.org
+  licenses:
+    - GPL3
+  categories:
+    - network
 - repo: t2
   srcname: wavemon
   visiblename: wavemon
@@ -1107,45 +1172,6 @@
   summary: Ncurses-based monitoring application for wireless network devices
   maintainers:
     - termux@github
-- repo: ubuntu_14_04
-  subrepo: trusty/universe
-  srcname: wavemon
-  binnames:
-    - wavemon
-  visiblename: wavemon
-  version: 0.7.6
-  origversion: 0.7.6-2
-  status: outdated
-  maintainers:
-    - jmccrohan@gmail.com
-  categories:
-    - universe/net
-- repo: ubuntu_16_04
-  subrepo: xenial/universe
-  srcname: wavemon
-  binnames:
-    - wavemon
-  visiblename: wavemon
-  version: 0.8.0
-  origversion: 0.8.0-1
-  status: outdated
-  maintainers:
-    - jmccrohan@gmail.com
-  categories:
-    - universe/net
-- repo: ubuntu_18_04
-  subrepo: bionic/universe
-  srcname: wavemon
-  binnames:
-    - wavemon
-  visiblename: wavemon
-  version: 0.8.1
-  origversion: 0.8.1-1
-  status: outdated
-  maintainers:
-    - jmccrohan@gmail.com
-  categories:
-    - universe/net
 - repo: ubuntu_20_04
   subrepo: focal/universe
   srcname: wavemon
@@ -1174,19 +1200,6 @@
     - universe/net
 - repo: ubuntu_24_04
   subrepo: noble/universe
-  srcname: wavemon
-  binnames:
-    - wavemon
-  visiblename: wavemon
-  version: 0.9.1
-  origversion: 0.9.1-1
-  status: outdated
-  maintainers:
-    - jmccrohan@gmail.com
-  categories:
-    - universe/net
-- repo: ubuntu_25_04
-  subrepo: plucky/universe
   srcname: wavemon
   binnames:
     - wavemon
