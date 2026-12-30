@@ -14,15 +14,15 @@ x install wavemon
 
 ## Code insight
 
-Total: **7,830** lines of code across **26** files in the top 5 languages.
+Total: **7,774** lines of code across **27** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 4,236 | 771 | 812 | 16 |
-| CHeader | 2,952 | 6,793 | 789 | 6 |
+| C | 4,204 | 780 | 815 | 17 |
+| CHeader | 2,919 | 6,793 | 789 | 6 |
 | Sh | 360 | 115 | 68 | 2 |
 | M4 | 220 | 109 | 29 | 1 |
-| Autoconf | 62 | 2 | 15 | 1 |
+| Autoconf | 71 | 4 | 16 | 1 |
 
 ## Source
 
@@ -40,37 +40,18 @@ Total: **7,830** lines of code across **26** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 13 · **Merged PRs**: 24 · **Open PRs**: 0 · **Closed issues**: 106 · **Open issues**: 6 · **Commits**: 521
+- **Releases**: 13 · **Merged PRs**: 24 · **Open PRs**: 0 · **Closed issues**: 106 · **Open issues**: 6 · **Commits**: 529
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 2 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-30 | 0 | 2 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-30 | 0 | 2 | 0 | 0 | 0 | 0 |
-| last180d | 2026-07-02 | 0 | 2 | 0 | 0 | 0 | 0 |
-| 360d | 2026-01-03 | 1 | 2 | 0 | 3 | 1 | 0 |
-| last720d | 2025-01-08 | 1 | 5 | 0 | 7 | 2 | 37 |
-
-## Distribution status
-
-Reported by **100** distros on [repology.org](https://repology.org/project/wavemon). **37** are ✅ on the latest upstream release, **57** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `0.9.7` | ✅ latest |
-| Debian 14 | `0.9.7` | ✅ latest |
-| Debian 13 | `0.9.1` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `0.9.1` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `0.9.1` | ⚠️ outdated |
-| Arch | `0.9.7` | ✅ latest |
-| Homebrew | `0.9.7` | ✅ latest |
-| Fedora rawhide | `0.9.7` | ✅ latest |
-| Nix unstable | `0.9.7` | ✅ latest |
-| Void | `0.9.7` | ✅ latest |
-| Alpine edge | `0.9.7` | ✅ latest |
-| openSUSE Tumbleweed | `0.9.7` | ✅ latest |
+| 30d | 2026-11-30 | 0 | 2 | 0 | 0 | 0 | 25 |
+| last60d | 2026-10-31 | 0 | 2 | 0 | 0 | 0 | 26 |
+| 90d | 2026-10-01 | 0 | 2 | 0 | 0 | 0 | 26 |
+| last180d | 2026-07-03 | 0 | 2 | 0 | 0 | 0 | 26 |
+| 360d | 2026-01-04 | 1 | 2 | 0 | 3 | 1 | 38 |
+| last720d | 2025-01-09 | 1 | 5 | 0 | 7 | 2 | 45 |
 
 ## Improve this data
 
@@ -81,4 +62,4 @@ Install metadata for wavemon lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:39:58Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T07:09:21Z._
