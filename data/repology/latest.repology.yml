@@ -1,78 +1,158 @@
-- repo: manjaro_unstable
-  subrepo: extra
+- repo: pureos_byzantium
+  subrepo: byzantium/main
   srcname: wavemon
-  binname: wavemon
+  binnames:
+    - wavemon
+  visiblename: wavemon
+  version: 0.9.1
+  origversion: 0.9.1-1
+  status: outdated
+  maintainers:
+    - jmccrohan@gmail.com
+  categories:
+    - net
+- repo: pld
+  srcname: wavemon
   visiblename: wavemon
   version: 0.9.7
   origversion: 0.9.7-1
-  status: newest
-  summary: Ncurses-based monitoring application for wireless network devices
-  licenses:
-    - GPL-3.0-or-later
-- repo: nix_unstable
+  status: outdated
+- repo: ptxdist
   srcname: wavemon
   visiblename: wavemon
-  version: 0.9.7
+  version: 0.7.5
   origversion: null
-  status: newest
+  status: outdated
+  licenses:
+    - GPL-3.0-or-later
+- repo: deepin_25
+  subrepo: community
+  srcname: wavemon
+  binnames:
+    - wavemon
+  visiblename: wavemon
+  version: 0.9.1
+  origversion: 0.9.1-1
+  status: outdated
+  maintainers:
+    - jmccrohan@gmail.com
+  categories:
+    - misc
+- repo: nix_stable_25_05
+  srcname: wavemon
+  visiblename: wavemon
+  version: 0.9.6
+  origversion: null
+  status: outdated
   summary: Ncurses-based monitoring application for wireless network devices
   maintainers:
     - 7c6f434c@mail.ru
     - fpletz@fnordicwalking.de
   licenses:
     - GPL-3.0-or-later
-- repo: alpine_3_18
-  subrepo: community
+- repo: devuan_4_0
+  subrepo: chimaera/main
   srcname: wavemon
-  binname: wavemon
+  binnames:
+    - wavemon
   visiblename: wavemon
-  version: 0.9.4
-  origversion: 0.9.4-r2
+  version: 0.9.1
+  origversion: 0.9.1-1
+  status: outdated
+  maintainers:
+    - jmccrohan@gmail.com
+  categories:
+    - net
+- repo: nix_stable_25_11
+  srcname: wavemon
+  visiblename: wavemon
+  version: 0.9.6
+  origversion: null
   status: outdated
   summary: Ncurses-based monitoring application for wireless network devices
   maintainers:
-    - fabian@affolter-engineering.ch
+    - 7c6f434c@mail.ru
+    - fpletz@fnordicwalking.de
   licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_18
-  subrepo: community
+    - GPL-3.0-or-later
+- repo: parrot
+  subrepo: parrot/main
   srcname: wavemon
-  binname: wavemon-doc
-  visiblename: wavemon-doc
-  version: 0.9.4
-  origversion: 0.9.4-r2
-  status: outdated
-  summary: Ncurses-based monitoring application for wireless network devices (documentation)
-  maintainers:
-    - fabian@affolter-engineering.ch
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_19
-  subrepo: community
-  srcname: wavemon
-  binname: wavemon
+  binnames:
+    - wavemon
   visiblename: wavemon
-  version: 0.9.5
-  origversion: 0.9.5-r0
+  version: 0.9.1
+  origversion: 0.9.1-1
   status: outdated
-  summary: Ncurses-based monitoring application for wireless network devices
   maintainers:
-    - fabian@affolter-engineering.ch
-  licenses:
-    - GPL-2.0-or-later
-- repo: debian_14
-  subrepo: forky/main
+    - jmccrohan@gmail.com
+  categories:
+    - net
+- repo: ubuntu_14_04
+  subrepo: trusty/universe
+  srcname: wavemon
+  binnames:
+    - wavemon
+  visiblename: wavemon
+  version: 0.7.6
+  origversion: 0.7.6-2
+  status: outdated
+  maintainers:
+    - jmccrohan@gmail.com
+  categories:
+    - universe/net
+- repo: debian_unstable
+  subrepo: sid/main
   srcname: wavemon
   binnames:
     - wavemon
   visiblename: wavemon
   version: 0.9.7
   origversion: 0.9.7-0.1
-  status: newest
+  status: outdated
   maintainers:
     - jmccrohan@gmail.com
   categories:
     - net
+- repo: alpine_3_18
+  subrepo: community
+  srcname: wavemon
+  binname: wavemon
+  visiblename: wavemon
+  version: 0.9.4
+  origversion: 0.9.4-r2
+  status: outdated
+  summary: Ncurses-based monitoring application for wireless network devices
+  maintainers:
+    - fabian@affolter-engineering.ch
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_18
+  subrepo: community
+  srcname: wavemon
+  binname: wavemon-doc
+  visiblename: wavemon-doc
+  version: 0.9.4
+  origversion: 0.9.4-r2
+  status: outdated
+  summary: Ncurses-based monitoring application for wireless network devices (documentation)
+  maintainers:
+    - fabian@affolter-engineering.ch
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_19
+  subrepo: community
+  srcname: wavemon
+  binname: wavemon
+  visiblename: wavemon
+  version: 0.9.5
+  origversion: 0.9.5-r0
+  status: outdated
+  summary: Ncurses-based monitoring application for wireless network devices
+  maintainers:
+    - fabian@affolter-engineering.ch
+  licenses:
+    - GPL-2.0-or-later
 - repo: alpine_3_19
   subrepo: community
   srcname: wavemon
@@ -197,7 +277,7 @@
   visiblename: wavemon
   version: 0.9.7
   origversion: 0.9.7-r0
-  status: newest
+  status: outdated
   summary: Ncurses-based monitoring application for wireless network devices
   maintainers:
     - fallback-mnt-alpine@repology
@@ -210,7 +290,7 @@
   visiblename: wavemon-doc
   version: 0.9.7
   origversion: 0.9.7-r0
-  status: newest
+  status: outdated
   summary: Ncurses-based monitoring application for wireless network devices (documentation)
   maintainers:
     - fallback-mnt-alpine@repology
@@ -223,7 +303,7 @@
   visiblename: wavemon
   version: 0.9.7
   origversion: 0.9.7-r0
-  status: newest
+  status: outdated
   summary: Ncurses-based monitoring application for wireless network devices
   maintainers:
     - fallback-mnt-alpine@repology
@@ -236,7 +316,7 @@
   visiblename: wavemon-doc
   version: 0.9.7
   origversion: 0.9.7-r0
-  status: newest
+  status: outdated
   summary: Ncurses-based monitoring application for wireless network devices (documentation)
   maintainers:
     - fallback-mnt-alpine@repology
@@ -249,7 +329,7 @@
   visiblename: wavemon
   version: 0.9.7
   origversion: 0.9.7-r0
-  status: newest
+  status: outdated
   summary: Ncurses-based monitoring application for wireless network devices
   maintainers:
     - fallback-mnt-alpine@repology
@@ -262,7 +342,7 @@
   visiblename: wavemon-doc
   version: 0.9.7
   origversion: 0.9.7-r0
-  status: newest
+  status: outdated
   summary: Ncurses-based monitoring application for wireless network devices (documentation)
   maintainers:
     - fallback-mnt-alpine@repology
@@ -301,12 +381,13 @@
   srcname: wavemon
   binname: wavemon
   visiblename: wavemon
-  version: 0.9.7
-  origversion: 0.9.7-1
+  version: 0.9.8
+  origversion: 0.9.8-1
   status: newest
   summary: Ncurses-based monitoring application for wireless network devices
   licenses:
     - GPL-3.0-or-later
+    - ISC
 - repo: aur
   srcname: wavemon-git
   binname: wavemon-git
@@ -358,40 +439,14 @@
     - jmccrohan@gmail.com
   categories:
     - net
-- repo: debian_unstable
-  subrepo: sid/main
+- repo: debian_14
+  subrepo: forky/main
   srcname: wavemon
   binnames:
     - wavemon
   visiblename: wavemon
   version: 0.9.7
   origversion: 0.9.7-0.1
-  status: newest
-  maintainers:
-    - jmccrohan@gmail.com
-  categories:
-    - net
-- repo: deepin_25
-  subrepo: community
-  srcname: wavemon
-  binnames:
-    - wavemon
-  visiblename: wavemon
-  version: 0.9.1
-  origversion: 0.9.1-1
-  status: outdated
-  maintainers:
-    - jmccrohan@gmail.com
-  categories:
-    - misc
-- repo: devuan_4_0
-  subrepo: chimaera/main
-  srcname: wavemon
-  binnames:
-    - wavemon
-  visiblename: wavemon
-  version: 0.9.1
-  origversion: 0.9.1-1
   status: outdated
   maintainers:
     - jmccrohan@gmail.com
@@ -405,7 +460,7 @@
   visiblename: wavemon
   version: 0.9.7
   origversion: 0.9.7-0.1
-  status: newest
+  status: outdated
   maintainers:
     - jmccrohan@gmail.com
   categories:
@@ -484,7 +539,7 @@
   visiblename: wavemon
   version: 0.9.7
   origversion: 0.9.7-1.fc43
-  status: newest
+  status: outdated
   summary: Ncurses-based monitoring application for wireless network devices
   licenses:
     - GPL-3.0-or-later AND ISC
@@ -498,7 +553,7 @@
   visiblename: wavemon
   version: 0.9.7
   origversion: 0.9.7-1.fc44
-  status: newest
+  status: outdated
   summary: Ncurses-based monitoring application for wireless network devices
   licenses:
     - GPL-3.0-or-later AND ISC
@@ -512,7 +567,7 @@
   visiblename: wavemon
   version: 0.9.7
   origversion: 0.9.7-2.fc45
-  status: newest
+  status: outdated
   summary: Ncurses-based monitoring application for wireless network devices
   licenses:
     - GPL-3.0-or-later AND ISC
@@ -526,34 +581,12 @@
   visiblename: wavemon
   version: 0.9.7
   origversion: 0.9.7-2.fc45
-  status: newest
+  status: outdated
   summary: Ncurses-based monitoring application for wireless network devices
   licenses:
     - GPL-3.0-or-later AND ISC
   categories:
     - Unspecified
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: wavemon
-  binname: wavemon
-  visiblename: wavemon
-  version: 0.9.7
-  origversion: 0.9.7-1
-  status: newest
-  summary: Ncurses-based monitoring application for wireless network devices
-  licenses:
-    - GPL-3.0-or-later
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: wavemon
-  binname: wavemon
-  visiblename: wavemon
-  version: 0.9.7
-  origversion: 0.9.7-1
-  status: newest
-  summary: Ncurses-based monitoring application for wireless network devices
-  licenses:
-    - GPL-3.0-or-later
 - repo: gentoo
   srcname: net-wireless/wavemon
   visiblename: net-wireless/wavemon
@@ -588,12 +621,12 @@
   visiblename: wavemon
   version: 0.9.7
   origversion: null
-  status: newest
+  status: outdated
   summary: Wireless network device monitor
 - repo: homebrew
   srcname: wavemon
   visiblename: wavemon
-  version: 0.9.7
+  version: 0.9.8
   origversion: null
   status: newest
   summary: Ncurses-based monitoring application for wireless network devices on Linux
@@ -605,7 +638,7 @@
   visiblename: wavemon
   version: 0.9.7
   origversion: 0.9.7-0.1
-  status: newest
+  status: outdated
   maintainers:
     - jmccrohan@gmail.com
   categories:
@@ -702,12 +735,46 @@
   visiblename: wavemon
   version: 0.9.7
   origversion: 0.9.7-1.mga11
-  status: newest
+  status: outdated
   summary: Ncurses-based monitoring application for wireless network devices
   licenses:
     - GPLv2+
   categories:
     - System/Networking
+- repo: manjaro_stable
+  subrepo: extra
+  srcname: wavemon
+  binname: wavemon
+  visiblename: wavemon
+  version: 0.9.7
+  origversion: 0.9.7-1
+  status: outdated
+  summary: Ncurses-based monitoring application for wireless network devices
+  licenses:
+    - GPL-3.0-or-later
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: wavemon
+  binname: wavemon
+  visiblename: wavemon
+  version: 0.9.7
+  origversion: 0.9.7-1
+  status: outdated
+  summary: Ncurses-based monitoring application for wireless network devices
+  licenses:
+    - GPL-3.0-or-later
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: wavemon
+  binname: wavemon
+  visiblename: wavemon
+  version: 0.9.8
+  origversion: 0.9.8-1
+  status: newest
+  summary: Ncurses-based monitoring application for wireless network devices
+  licenses:
+    - GPL-3.0-or-later
+    - ISC
 - repo: nix_stable_24_05
   srcname: wavemon
   visiblename: wavemon
@@ -732,36 +799,12 @@
     - fpletz@fnordicwalking.de
   licenses:
     - GPL-3.0-or-later
-- repo: nix_stable_25_05
-  srcname: wavemon
-  visiblename: wavemon
-  version: 0.9.6
-  origversion: null
-  status: outdated
-  summary: Ncurses-based monitoring application for wireless network devices
-  maintainers:
-    - 7c6f434c@mail.ru
-    - fpletz@fnordicwalking.de
-  licenses:
-    - GPL-3.0-or-later
-- repo: nix_stable_25_11
-  srcname: wavemon
-  visiblename: wavemon
-  version: 0.9.6
-  origversion: null
-  status: outdated
-  summary: Ncurses-based monitoring application for wireless network devices
-  maintainers:
-    - 7c6f434c@mail.ru
-    - fpletz@fnordicwalking.de
-  licenses:
-    - GPL-3.0-or-later
 - repo: nix_stable_26_05
   srcname: wavemon
   visiblename: wavemon
   version: 0.9.7
   origversion: null
-  status: newest
+  status: outdated
   summary: Ncurses-based monitoring application for wireless network devices
   maintainers:
     - 7c6f434c@mail.ru
@@ -773,7 +816,19 @@
   visiblename: wavemon
   version: 0.9.7
   origversion: null
-  status: newest
+  status: outdated
+  summary: Ncurses-based monitoring application for wireless network devices
+  maintainers:
+    - 7c6f434c@mail.ru
+    - fpletz@fnordicwalking.de
+  licenses:
+    - GPL-3.0-or-later
+- repo: nix_unstable
+  srcname: wavemon
+  visiblename: wavemon
+  version: 0.9.7
+  origversion: null
+  status: outdated
   summary: Ncurses-based monitoring application for wireless network devices
   maintainers:
     - 7c6f434c@mail.ru
@@ -804,7 +859,7 @@
   visiblename: wavemon
   version: 0.9.7
   origversion: 0.9.7-1
-  status: newest
+  status: outdated
   summary: Wireless network devices monitoring application
   maintainers:
     - bero@lindev.ch
@@ -820,7 +875,7 @@
   visiblename: wavemon
   version: 0.9.7
   origversion: 0.9.7-2
-  status: newest
+  status: outdated
   summary: Wireless network devices monitoring application
   maintainers:
     - bero@lindev.ch
@@ -862,7 +917,7 @@
   visiblename: wavemon
   version: 0.9.7
   origversion: 0.9.7-1.6
-  status: newest
+  status: outdated
   summary: An ncurses monitoring application for wireless network devices
   licenses:
     - GPL-2.0-or-later
@@ -877,7 +932,7 @@
   visiblename: wavemon
   version: 0.9.7
   origversion: 0.9.7-54.19
-  status: newest
+  status: outdated
   summary: An ncurses monitoring application for wireless network devices
   licenses:
     - GPL-2.0-or-later
@@ -922,46 +977,6 @@
     - net
 - repo: parrot
   subrepo: parrot-updates/main
-  srcname: wavemon
-  binnames:
-    - wavemon
-  visiblename: wavemon
-  version: 0.9.1
-  origversion: 0.9.1-1
-  status: outdated
-  maintainers:
-    - jmccrohan@gmail.com
-  categories:
-    - net
-- repo: parrot
-  subrepo: parrot/main
-  srcname: wavemon
-  binnames:
-    - wavemon
-  visiblename: wavemon
-  version: 0.9.1
-  origversion: 0.9.1-1
-  status: outdated
-  maintainers:
-    - jmccrohan@gmail.com
-  categories:
-    - net
-- repo: pld
-  srcname: wavemon
-  visiblename: wavemon
-  version: 0.9.7
-  origversion: 0.9.7-1
-  status: newest
-- repo: ptxdist
-  srcname: wavemon
-  visiblename: wavemon
-  version: 0.7.5
-  origversion: null
-  status: outdated
-  licenses:
-    - GPL-3.0-or-later
-- repo: pureos_byzantium
-  subrepo: byzantium/main
   srcname: wavemon
   binnames:
     - wavemon
@@ -1020,7 +1035,7 @@
   visiblename: wavemon
   version: 0.9.7
   origversion: 0.9.7-0.1
-  status: newest
+  status: outdated
   maintainers:
     - jmccrohan@gmail.com
   categories:
@@ -1064,7 +1079,7 @@
   visiblename: network/wavemon
   version: 0.9.7
   origversion: null
-  status: newest
+  status: outdated
   maintainers:
     - ricardsonwilliams+slackbuild@gmail.com
   categories:
@@ -1089,7 +1104,7 @@
   visiblename: wavemon
   version: 0.9.7
   origversion: null
-  status: newest
+  status: outdated
   summary: An ncurses-based monitoring application for wireless network devices.
   maintainers:
     - paul@slitaz.org
@@ -1102,7 +1117,7 @@
   visiblename: wavemon
   version: 0.9.7
   origversion: null
-  status: newest
+  status: outdated
   summary: A ncurses-based monitoring application for wireless devices
   maintainers:
     - rene@exactco.de
@@ -1114,25 +1129,12 @@
   srcname: wavemon
   binname: wavemon
   visiblename: wavemon
-  version: 0.9.7
+  version: 0.9.8
   origversion: null
   status: newest
   summary: Ncurses-based monitoring application for wireless network devices
   maintainers:
     - termux@github
-- repo: ubuntu_14_04
-  subrepo: trusty/universe
-  srcname: wavemon
-  binnames:
-    - wavemon
-  visiblename: wavemon
-  version: 0.7.6
-  origversion: 0.7.6-2
-  status: outdated
-  maintainers:
-    - jmccrohan@gmail.com
-  categories:
-    - universe/net
 - repo: ubuntu_16_04
   subrepo: xenial/universe
   srcname: wavemon
@@ -1245,7 +1247,7 @@
   visiblename: wavemon
   version: 0.9.7
   origversion: 0.9.7-0.1
-  status: newest
+  status: outdated
   maintainers:
     - jmccrohan@gmail.com
   categories:
@@ -1258,7 +1260,7 @@
   visiblename: wavemon
   version: 0.9.7
   origversion: 0.9.7-0.1
-  status: newest
+  status: outdated
   maintainers:
     - jmccrohan@gmail.com
   categories:
@@ -1282,7 +1284,7 @@
   visiblename: wavemon
   version: 0.9.7
   origversion: 0.9.7_1
-  status: newest
+  status: outdated
   summary: Ncurses-based monitoring application for wireless network devices
   maintainers:
     - leah@vuxu.org
