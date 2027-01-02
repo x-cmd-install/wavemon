@@ -24,6 +24,16 @@ Total: **7,774** lines of code across **27** files in the top 5 languages.
 | M4 | 220 | 109 | 29 | 1 |
 | Autoconf | 71 | 4 | 16 | 1 |
 
+## OpenSSF Scorecard
+
+Overall score: **2.3 / 10**
+
+Lowest-scoring checks:
+
+- **Packaging** (-1/10) — packaging workflow not detected
+- **Code-Review** (2/10) — Found 6/30 approved changesets -- score normalized to 2
+- **Token-Permissions** (-1/10) — No tokens found
+
 ## Source
 
 - **Upstream**: <https://github.com/uoaerg/wavemon>
@@ -32,7 +42,7 @@ Total: **7,774** lines of code across **27** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.9.8` (2026-12-31)
-- **Last commit**: 2026-12-29
+- **Last commit**: 2027-01-01
 
 ## Popularity
 
@@ -40,18 +50,37 @@ Total: **7,774** lines of code across **27** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 14 · **Merged PRs**: 24 · **Open PRs**: 0 · **Closed issues**: 106 · **Open issues**: 6 · **Commits**: 529
+- **Releases**: 14 · **Merged PRs**: 24 · **Open PRs**: 0 · **Closed issues**: 106 · **Open issues**: 6 · **Commits**: 532
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 1 | 2 | 0 | 0 | 0 | 25 |
-| last60d | 2026-11-02 | 1 | 2 | 0 | 0 | 0 | 26 |
-| 90d | 2026-10-03 | 1 | 2 | 0 | 0 | 0 | 26 |
-| last180d | 2026-07-05 | 1 | 2 | 0 | 0 | 0 | 26 |
-| 360d | 2026-01-06 | 2 | 2 | 0 | 3 | 1 | 38 |
-| last720d | 2025-01-11 | 2 | 5 | 0 | 7 | 2 | 45 |
+| 30d | 2026-12-03 | 1 | 1 | 0 | 0 | 0 | 28 |
+| last60d | 2026-11-03 | 1 | 2 | 0 | 0 | 0 | 29 |
+| 90d | 2026-10-04 | 1 | 2 | 0 | 0 | 0 | 29 |
+| last180d | 2026-07-06 | 1 | 2 | 0 | 0 | 0 | 29 |
+| 360d | 2026-01-07 | 2 | 2 | 0 | 3 | 1 | 41 |
+| last720d | 2025-01-12 | 2 | 5 | 0 | 7 | 2 | 48 |
+
+## Distribution status
+
+Reported by **100** distros on [repology.org](https://repology.org/project/wavemon). **4** are ✅ on the latest upstream release, **90** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `0.9.7` | ⚠️ outdated |
+| Debian 14 | `0.9.7` | ⚠️ outdated |
+| Debian 13 | `0.9.1` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `0.9.1` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `0.9.1` | ⚠️ outdated |
+| Arch | `0.9.8` | ✅ latest |
+| Homebrew | `0.9.8` | ✅ latest |
+| Fedora rawhide | `0.9.7` | ⚠️ outdated |
+| Nix unstable | `0.9.7` | ⚠️ outdated |
+| Void | `0.9.7` | ⚠️ outdated |
+| Alpine edge | `0.9.7` | ⚠️ outdated |
+| openSUSE Tumbleweed | `0.9.7` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -62,4 +91,4 @@ Install metadata for wavemon lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:33:04Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:09:41Z._
